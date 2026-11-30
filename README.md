@@ -78,6 +78,18 @@ Desenvolvo plataformas, APIs, integrações e automações para transformar oper
 ## Projetos públicos em destaque
 
 <!-- AUTO:PROJECTS:START -->
+### [apex_students](https://github.com/Tito174BR/apex_students)
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+
+Projeto público mantido por Marcus Vinicius.
+
+`TypeScript` • ⭐ 0 • ⑂ 0 • Atualizado em 30 de nov. de 2026
+
+[Código](https://github.com/Tito174BR/apex_students)
+
+---
+
 ### [ledgerguard](https://github.com/Tito174BR/ledgerguard)
 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
@@ -161,33 +173,21 @@ Projeto público mantido por Marcus Vinicius.
 `HTML` • ⭐ 0 • ⑂ 0 • Atualizado em 15 de set. de 2022
 
 [Código](https://github.com/Tito174BR/tipagem_sanguinea)
-
----
-
-### [matt](https://github.com/Tito174BR/matt)
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-
-Projeto público mantido por Marcus Vinicius.
-
-⭐ 0 • ⑂ 0 • Atualizado em 06 de ago. de 2022
-
-[Código](https://github.com/Tito174BR/matt)
 <!-- AUTO:PROJECTS:END -->
 
 ## Atividade pública recente
 
 <!-- AUTO:ACTIVITY:START -->
+- **30 de nov. de 2026 · GitHub:** [Enviou 0 commit(s)](https://github.com/Tito174BR/apex_students) em **Tito174BR/apex_students**
+- **30 de nov. de 2026 · GitHub:** [Enviou 0 commit(s)](https://github.com/Tito174BR/apex_students) em **Tito174BR/apex_students**
+- **30 de nov. de 2026 · GitHub:** [Enviou 0 commit(s)](https://github.com/Tito174BR/apex_students) em **Tito174BR/apex_students**
+- **30 de nov. de 2026 · GitLab:** Enviou 1 commit(s) para master em **Projeto #88527580**
+- **30 de nov. de 2026 · GitLab:** Enviou 1 commit(s) para master em **Projeto #88527580**
+- **29 de nov. de 2026 · GitLab:** Enviou 1 commit(s) para master em **Projeto #88527580**
 - **20 de nov. de 2026 · GitLab:** Enviou 1 commit(s) para master em **Projeto #88527580**
 - **20 de nov. de 2026 · GitLab:** Enviou 2 commit(s) para master em **Projeto #88527580**
 - **20 de nov. de 2026 · GitLab:** Enviou 11 commit(s) para master em **Projeto #88527580**
 - **20 de nov. de 2026 · GitLab:** Enviou 1 commit(s) para master em **Projeto #88527580**
-- **20 de nov. de 2026 · GitLab:** Enviou 6 commit(s) para master em **Projeto #88527580**
-- **10 de nov. de 2026 · GitLab:** Enviou 8 commit(s) para master em **Projeto #88527580**
-- **06 de nov. de 2026 · GitLab:** Enviou 7 commit(s) para master em **Projeto #88527580**
-- **05 de nov. de 2026 · GitLab:** joined apex_students em **Projeto #88527580**
-- **09 de dez. de 2024 · GitLab:** pushed new Codebase Typescript em **Projeto #65234844**
-- **09 de dez. de 2024 · GitLab:** created Codebase Typescript em **Projeto #65234844**
 <!-- AUTO:ACTIVITY:END -->
 
 ## Foco atual
@@ -209,7 +209,7 @@ Projeto público mantido por Marcus Vinicius.
 <div align="center">
 
 <!-- AUTO:UPDATED:START -->
-Última sincronização pública: **29 de novembro de 2026 às 12:41**.
+Última sincronização pública: **30 de novembro de 2026 às 16:28**.
 <!-- AUTO:UPDATED:END -->
 
 </div>

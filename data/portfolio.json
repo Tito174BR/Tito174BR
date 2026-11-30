@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:41:15.190Z",
+  "generatedAt": "2026-11-30T19:28:38.624Z",
   "profile": {
     "name": "Marcus Vinicius",
     "username": "Tito174BR",
@@ -17,48 +17,58 @@
     ]
   },
   "totals": {
-    "publicProjects": 12,
+    "publicProjects": 13,
     "stars": 0,
     "forks": 0,
-    "publicCommits": 40,
+    "publicCommits": 100,
     "recentActivities": 10,
     "followers": 3
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 4583,
-      "percentage": 41.7
+      "bytes": 4585,
+      "percentage": 38.2
     },
     {
       "name": "TypeScript",
-      "bytes": 3714,
-      "percentage": 33.8
+      "bytes": 4391,
+      "percentage": 36.6
     },
     {
       "name": "HTML",
-      "bytes": 1089,
-      "percentage": 9.9
+      "bytes": 1090,
+      "percentage": 9.1
     },
     {
       "name": "Shell",
       "bytes": 928,
-      "percentage": 8.4
+      "percentage": 7.7
     },
     {
       "name": "CSS",
-      "bytes": 480,
-      "percentage": 4.4
+      "bytes": 487,
+      "percentage": 4.1
+    },
+    {
+      "name": "Vue",
+      "bytes": 258,
+      "percentage": 2.2
     },
     {
       "name": "Dockerfile",
-      "bytes": 117,
-      "percentage": 1.1
+      "bytes": 118,
+      "percentage": 1
     },
     {
       "name": "PLpgSQL",
-      "bytes": 80,
-      "percentage": 0.7
+      "bytes": 99,
+      "percentage": 0.8
+    },
+    {
+      "name": "Python",
+      "bytes": 36,
+      "percentage": 0.3
     },
     {
       "name": "Makefile",
@@ -67,6 +77,33 @@
     }
   ],
   "projects": [
+    {
+      "platform": "github",
+      "name": "apex_students",
+      "fullName": "Tito174BR/apex_students",
+      "description": null,
+      "url": "https://github.com/Tito174BR/apex_students",
+      "homepage": null,
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 3457040,
+        "Vue": 1320424,
+        "Python": 183626,
+        "PLpgSQL": 93054,
+        "CSS": 36597,
+        "JavaScript": 11044,
+        "HTML": 6131,
+        "Dockerfile": 3781
+      },
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "updatedAt": "2026-11-30T16:43:50Z",
+      "createdAt": "2026-11-30T04:47:10Z",
+      "topics": [],
+      "archived": false,
+      "fork": false
+    },
     {
       "platform": "github",
       "name": "ledgerguard",
@@ -230,27 +267,36 @@
       "topics": [],
       "archived": false,
       "fork": false
-    },
-    {
-      "platform": "github",
-      "name": "matt",
-      "fullName": "Tito174BR/matt",
-      "description": null,
-      "url": "https://github.com/Tito174BR/matt",
-      "homepage": null,
-      "language": null,
-      "languages": {},
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "updatedAt": "2022-08-06T16:31:20Z",
-      "createdAt": "2022-08-06T16:18:01Z",
-      "topics": [],
-      "archived": false,
-      "fork": false
     }
   ],
   "allProjects": [
+    {
+      "platform": "github",
+      "name": "apex_students",
+      "fullName": "Tito174BR/apex_students",
+      "description": null,
+      "url": "https://github.com/Tito174BR/apex_students",
+      "homepage": null,
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 3457040,
+        "Vue": 1320424,
+        "Python": 183626,
+        "PLpgSQL": 93054,
+        "CSS": 36597,
+        "JavaScript": 11044,
+        "HTML": 6131,
+        "Dockerfile": 3781
+      },
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "updatedAt": "2026-11-30T16:43:50Z",
+      "createdAt": "2026-11-30T04:47:10Z",
+      "topics": [],
+      "archived": false,
+      "fork": false
+    },
     {
       "platform": "github",
       "name": "ledgerguard",
@@ -517,6 +563,63 @@
   ],
   "activity": [
     {
+      "platform": "github",
+      "type": "PushEvent",
+      "repository": "Tito174BR/apex_students",
+      "url": "https://github.com/Tito174BR/apex_students",
+      "createdAt": "2026-11-30T13:56:32Z",
+      "action": "Enviou 0 commit(s)",
+      "count": 0
+    },
+    {
+      "platform": "github",
+      "type": "PushEvent",
+      "repository": "Tito174BR/apex_students",
+      "url": "https://github.com/Tito174BR/apex_students",
+      "createdAt": "2026-11-30T13:46:30Z",
+      "action": "Enviou 0 commit(s)",
+      "count": 0
+    },
+    {
+      "platform": "github",
+      "type": "PushEvent",
+      "repository": "Tito174BR/apex_students",
+      "url": "https://github.com/Tito174BR/apex_students",
+      "createdAt": "2026-11-30T13:29:05Z",
+      "action": "Enviou 0 commit(s)",
+      "count": 0
+    },
+    {
+      "platform": "gitlab",
+      "type": "pushed to",
+      "repository": "Projeto #88527580",
+      "url": null,
+      "createdAt": "2026-11-30T04:38:23.717Z",
+      "projectPath": "project/88527580",
+      "action": "Enviou 1 commit(s) para master",
+      "count": 1
+    },
+    {
+      "platform": "gitlab",
+      "type": "pushed to",
+      "repository": "Projeto #88527580",
+      "url": null,
+      "createdAt": "2026-11-30T04:37:40.680Z",
+      "projectPath": "project/88527580",
+      "action": "Enviou 1 commit(s) para master",
+      "count": 1
+    },
+    {
+      "platform": "gitlab",
+      "type": "pushed to",
+      "repository": "Projeto #88527580",
+      "url": null,
+      "createdAt": "2026-11-29T22:26:32.889Z",
+      "projectPath": "project/88527580",
+      "action": "Enviou 1 commit(s) para master",
+      "count": 1
+    },
+    {
       "platform": "gitlab",
       "type": "pushed to",
       "repository": "Projeto #88527580",
@@ -555,78 +658,18 @@
       "projectPath": "project/88527580",
       "action": "Enviou 1 commit(s) para master",
       "count": 1
-    },
-    {
-      "platform": "gitlab",
-      "type": "pushed to",
-      "repository": "Projeto #88527580",
-      "url": null,
-      "createdAt": "2026-11-20T18:26:43.885Z",
-      "projectPath": "project/88527580",
-      "action": "Enviou 6 commit(s) para master",
-      "count": 6
-    },
-    {
-      "platform": "gitlab",
-      "type": "pushed to",
-      "repository": "Projeto #88527580",
-      "url": null,
-      "createdAt": "2026-11-10T19:45:42.074Z",
-      "projectPath": "project/88527580",
-      "action": "Enviou 8 commit(s) para master",
-      "count": 8
-    },
-    {
-      "platform": "gitlab",
-      "type": "pushed to",
-      "repository": "Projeto #88527580",
-      "url": null,
-      "createdAt": "2026-11-06T14:50:55.873Z",
-      "projectPath": "project/88527580",
-      "action": "Enviou 7 commit(s) para master",
-      "count": 7
-    },
-    {
-      "platform": "gitlab",
-      "type": "joined",
-      "repository": "Projeto #88527580",
-      "url": null,
-      "createdAt": "2026-11-05T03:00:41.797Z",
-      "projectPath": "project/88527580",
-      "action": "joined apex_students",
-      "count": 1
-    },
-    {
-      "platform": "gitlab",
-      "type": "pushed new",
-      "repository": "Projeto #65234844",
-      "url": null,
-      "createdAt": "2024-12-09T13:16:34.741Z",
-      "projectPath": "project/65234844",
-      "action": "pushed new Codebase Typescript",
-      "count": 1
-    },
-    {
-      "platform": "gitlab",
-      "type": "created",
-      "repository": "Projeto #65234844",
-      "url": null,
-      "createdAt": "2024-12-09T13:09:12.520Z",
-      "projectPath": "project/65234844",
-      "action": "created Codebase Typescript",
-      "count": 1
     }
   ],
   "contributions": {
     "github": {
-      "totalCommitContributions": 6,
+      "totalCommitContributions": 90,
       "totalIssueContributions": 0,
       "totalPullRequestContributions": 0,
       "totalPullRequestReviewContributions": 0,
-      "totalRepositoryContributions": 3,
+      "totalRepositoryContributions": 4,
       "restrictedContributionsCount": 0,
       "contributionCalendar": {
-        "totalContributions": 9,
+        "totalContributions": 94,
         "weeks": [
           {
             "contributionDays": [
@@ -1935,7 +1978,7 @@
               {
                 "date": "2026-07-22",
                 "contributionCount": 5,
-                "color": "#216e39"
+                "color": "#30a14e"
               },
               {
                 "date": "2026-07-23",
@@ -1989,7 +2032,7 @@
               {
                 "date": "2026-08-01",
                 "contributionCount": 4,
-                "color": "#216e39"
+                "color": "#30a14e"
               }
             ]
           },
@@ -2529,8 +2572,8 @@
               },
               {
                 "date": "2026-11-06",
-                "contributionCount": 0,
-                "color": "#ebedf0"
+                "contributionCount": 7,
+                "color": "#216e39"
               },
               {
                 "date": "2026-11-07",
@@ -2543,18 +2586,18 @@
             "contributionDays": [
               {
                 "date": "2026-11-08",
-                "contributionCount": 0,
-                "color": "#ebedf0"
+                "contributionCount": 1,
+                "color": "#9be9a8"
               },
               {
                 "date": "2026-11-09",
-                "contributionCount": 0,
-                "color": "#ebedf0"
+                "contributionCount": 2,
+                "color": "#40c463"
               },
               {
                 "date": "2026-11-10",
-                "contributionCount": 0,
-                "color": "#ebedf0"
+                "contributionCount": 5,
+                "color": "#30a14e"
               },
               {
                 "date": "2026-11-11",
@@ -2573,8 +2616,8 @@
               },
               {
                 "date": "2026-11-14",
-                "contributionCount": 0,
-                "color": "#ebedf0"
+                "contributionCount": 1,
+                "color": "#9be9a8"
               }
             ]
           },
@@ -2582,33 +2625,33 @@
             "contributionDays": [
               {
                 "date": "2026-11-15",
-                "contributionCount": 0,
-                "color": "#ebedf0"
+                "contributionCount": 2,
+                "color": "#40c463"
               },
               {
                 "date": "2026-11-16",
-                "contributionCount": 0,
-                "color": "#ebedf0"
+                "contributionCount": 2,
+                "color": "#40c463"
               },
               {
                 "date": "2026-11-17",
-                "contributionCount": 0,
-                "color": "#ebedf0"
+                "contributionCount": 3,
+                "color": "#40c463"
               },
               {
                 "date": "2026-11-18",
-                "contributionCount": 0,
-                "color": "#ebedf0"
+                "contributionCount": 3,
+                "color": "#40c463"
               },
               {
                 "date": "2026-11-19",
-                "contributionCount": 0,
-                "color": "#ebedf0"
+                "contributionCount": 2,
+                "color": "#40c463"
               },
               {
                 "date": "2026-11-20",
-                "contributionCount": 0,
-                "color": "#ebedf0"
+                "contributionCount": 11,
+                "color": "#216e39"
               },
               {
                 "date": "2026-11-21",
@@ -2660,29 +2703,34 @@
             "contributionDays": [
               {
                 "date": "2026-11-29",
-                "contributionCount": 0,
-                "color": "#ebedf0"
+                "contributionCount": 2,
+                "color": "#40c463"
+              },
+              {
+                "date": "2026-11-30",
+                "contributionCount": 44,
+                "color": "#216e39"
               }
             ]
           }
         ]
       }
     },
-    "gitlabRecentPushCommits": 36
+    "gitlabRecentPushCommits": 39
   },
   "platformStats": {
     "github": {
-      "publicRepositories": 10,
+      "publicRepositories": 11,
       "stars": 0,
       "forks": 0,
       "recentPushCommits": 0,
-      "indexedPublicCommits": 38
+      "indexedPublicCommits": 98
     },
     "gitlab": {
       "publicRepositories": 2,
       "stars": 0,
       "forks": 0,
-      "recentPushCommits": 36,
+      "recentPushCommits": 39,
       "repositoryCommits": 2
     }
   },
@@ -2701,7 +2749,7 @@
         "blog": "",
         "followers": 3,
         "following": 6,
-        "publicRepos": 12,
+        "publicRepos": 13,
         "createdAt": "2020-03-12T01:19:14Z"
       }
     },
